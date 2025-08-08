@@ -1,0 +1,92 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #87ceeb 0%, #e0f7ff 100%);
+  color: #1e293b;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  display: grid;
+  place-items: center;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.title {
+  margin: 10px 0 0;
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+.game-wrap {
+  position: relative;
+  width: 420px;
+  height: 720px;
+}
+#game {
+  width: 420px;
+  height: 720px;
+  border-radius: 12px;
+  background: #b6f0ff;
+  box-shadow: 0 10px 30px rgba(0,0,0,.15), inset 0 0 0 2px rgba(255,255,255,.6);
+}
+.overlay-top {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  z-index: 5;
+  pointer-events: none;
+}
+.overlay-row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start; /* üstten hizala */
+}
+.overlay-row img {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  display: block; /* baseline boşluğunu kaldır */
+}
+.overlay-row img.cow3 {
+  width: 48px;  /* daha küçük */
+  height: 48px;
+  margin-top: 3px; /* çok az aşağı indir */
+}
+.overlay-top-text {
+  font-size: 12px;
+  color: #0f172a;
+  background: rgba(255,255,255,.6);
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+.overlay-bottom-left {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  font-size: 12px;
+  color: #0f172a;
+  background: rgba(255, 255, 255, 0.6);
+  padding: 4px 6px;
+  border-radius: 6px;
+  user-select: none;
+  pointer-events: none;
+}
+.overlay-bottom-right {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  font-size: 12px;
+  color: #0f172a;
+  background: rgba(255, 255, 255, 0.6);
+  padding: 4px 6px;
+  border-radius: 6px;
+  user-select: none;
+  pointer-events: none;
+}
+.hud { font-size: 12px; opacity: .8; } 
